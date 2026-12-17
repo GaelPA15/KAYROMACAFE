@@ -1,0 +1,10 @@
+import { MapPin, Navigation } from "lucide-react";
+const costaAzul = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3818.5485004154707!2d-99.8486734!3d16.848740199999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ca59691d92243f%3A0xac360ea000706350!2sKayroma%20Caf%C3%A9!5e0!3m2!1ses-419!2smx!4v1797478488373!5m2!1ses-419!2smx";
+const condesa = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15273.52437887569!2d-99.88402873277663!3d16.85703237736504!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ca59bfea28d1f9%3A0xfeb50b666c71ce91!2sKayroma%20Caf%C3%A9!5e0!3m2!1ses-419!2smx!4v1797478517921!5m2!1ses-419!2smx";
+export default function Locations() {
+ return <><section className="page-banner locations-banner"><div><span className="eyebrow eyebrow-gold">KAYROMA CAFÉ</span><h1>Nuestras <em>sucursales.</em></h1><p>Encuentra tu Kayroma más cercano en Acapulco.</p></div></section>
+ <section className="locations-wrap">
+  <article className="location-card"><div className="location-info"><span className="eyebrow">SUCURSAL 01</span><h2>KAYROMA<br/><em>COSTA AZUL</em></h2><p><MapPin size={17}/> Acapulco, Guerrero</p><a className="button button-dark" href="https://www.google.com/maps?q=16.8487402,-99.8486734" target="_blank" rel="noreferrer">Cómo llegar <Navigation size={16}/></a></div><div className="map-frame"><iframe src={costaAzul} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen title="Mapa Kayroma Costa Azul"/></div></article>
+  <article className="location-card"><div className="location-info"><span className="eyebrow">SUCURSAL 02</span><h2>KAYROMA<br/><em>CONDESA</em></h2><p><MapPin size={17}/> Acapulco, Guerrero</p><a className="button button-dark" href="https://www.google.com/maps?q=16.85703237736504,-99.88402873277663" target="_blank" rel="noreferrer">Cómo llegar <Navigation size={16}/></a></div><div className="map-frame"><iframe src={condesa} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen title="Mapa Kayroma Condesa"/></div></article>
+ </section></>;
+}
